@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Warkop Imoet - Menu & Kasir</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>☕ Warkop Imoet - Sistem Kasir</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="menu.html" class="active">Menu & Kasir</a></li>
+          <li><a href="about.html">Tentang</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="menu-section">
+        <h2>Daftar Menu</h2>
+        <div class="menu-item">
+          <span>1. Kopi Hitam</span>
+          <span>Rp 10.000</span>
+          <input type="number" min="0" value="0" data-price="10000" />
+        </div>
+        <div class="menu-item">
+          <span>2. Kopi Susu</span>
+          <span>Rp 12.000</span>
+          <input type="number" min="0" value="0" data-price="12000" />
+        </div>
+        <div class="menu-item">
+          <span>3. Teh Manis</span>
+          <span>Rp 8.000</span>
+          <input type="number" min="0" value="0" data-price="8000" />
+        </div>
+        <div class="menu-item">
+          <span>4. Indomie Rebus</span>
+          <span>Rp 15.000</span>
+          <input type="number" min="0" value="0" data-price="15000" />
+        </div>
+        <div class="menu-item">
+          <span>5. Roti Bakar</span>
+          <span>Rp 10.000</span>
+          <input type="number" min="0" value="0" data-price="10000" />
+        </div>
+
+        <button id="hitungBtn">Hitung Total</button>
+      </section>
+
+      <section class="hasil-section">
+        <h2>Ringkasan Pesanan</h2>
+        <ul id="orderList"></ul>
+        <h3>Total Bayar: <span id="totalHarga">Rp 0</span></h3>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Warkop Imoet</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
